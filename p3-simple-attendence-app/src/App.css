@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+}
+
+.student-section {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+}
+
+.list {
+  border: 2px solid black;
+  padding: 1rem;
+  /* margin: 2rem; */
+}
+
+button {
+  margin: .5rem;
+}
